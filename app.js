@@ -169,17 +169,17 @@
     document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
       btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === lang ? "true" : "false");
     });
-    try { localStorage.setItem("bs-lang", lang); } catch (e) {}
+    try { localStorage.setItem("bs-lang-v2", lang); } catch (e) {}
   }
 
   function initialLang() {
     var q = new URLSearchParams(location.search).get("lang");
     if (q === "en" || q === "ar") return q;
     try {
-      var saved = localStorage.getItem("bs-lang");
+      var saved = localStorage.getItem("bs-lang-v2");
       if (saved === "en" || saved === "ar") return saved;
     } catch (e) {}
-    return "ar";
+    return "en";
   }
 
   document.querySelectorAll("[data-set-lang]").forEach(function (btn) {

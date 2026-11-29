@@ -72,15 +72,37 @@ button { font: inherit; }
 .wrap.narrow { width: min(720px, calc(100% - 2rem)); }
 
 /* Nav */
-.nav {
+.topbar {
   position: sticky;
   top: 0;
   z-index: 20;
+}
+.lang-strip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.45rem 1rem;
+  background: rgba(18, 16, 40, 0.94);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+}
+.lang-strip .lang {
+  padding: 4px;
+  border-width: 1.5px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.04), 0 8px 24px rgba(0,0,0,0.25);
+}
+.lang-strip .lang-btn {
+  min-height: 44px;
+  min-width: 7.2rem;
+  padding: 0.45rem 1.2rem;
+  font-size: 1rem;
+}
+.nav {
   display: flex;
   align-items: center;
   gap: 1rem;
   padding: 0.55rem 1.1rem;
-  background: rgba(8, 8, 24, 0.78);
+  background: rgba(8, 8, 24, 0.86);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }

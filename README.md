@@ -4,7 +4,7 @@ Live site: https://cliffordlandman-alt.github.io/build-society-site/
 
 Public GitHub repo: https://github.com/cliffordlandman-alt/build-society-site
 
-Bilingual (Arabic default, English toggle, proper RTL) marketing site for Build Society. Served on GitHub Pages from the `main` branch.
+Bilingual (English default, Arabic toggle with proper RTL; use ?lang=ar to open in Arabic) marketing site for Build Society. Served on GitHub Pages from the `main` branch.
 
 ## Brand assets
 
